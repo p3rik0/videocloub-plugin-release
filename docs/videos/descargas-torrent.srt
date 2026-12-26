@@ -1,0 +1,110 @@
+1
+00:00:02,330 --> 00:00:05,593
+Vamos a simular la descarga de un cortometraje
+propio.
+
+2
+00:00:05,593 --> 00:00:09,883
+Usa el complemento solo para archivos que
+puedas descargar y compartir.
+
+3
+00:00:10,622 --> 00:00:13,432
+Escribe el título. Cuando pulses Buscar,
+
+4
+00:00:13,432 --> 00:00:16,874
+se enviará la consulta a los índices
+habilitados.
+
+5
+00:00:17,622 --> 00:00:21,616
+Abre Preferencias. Aquí puedes elegir el
+idioma y la calidad.
+
+6
+00:00:21,616 --> 00:00:25,349
+Revisa las opciones de envío de datos antes de
+continuar.
+
+7
+00:00:26,080 --> 00:00:31,265
+Cierra las preferencias y pulsa Buscar. Vamos
+a elegir el archivo a mano.
+
+8
+00:00:31,997 --> 00:00:37,083
+Estas dos versiones ocupan distinto espacio.
+Las semillas indican cuántos usuarios
+
+9
+00:00:37,083 --> 00:00:41,860
+ofrecen el archivo completo. El idioma
+anunciado puede requerir comprobación.
+
+10
+00:00:42,622 --> 00:00:47,310
+Vamos a elegir la primera versión. En una
+descarga real, al pulsar Descargar,
+
+11
+00:00:47,310 --> 00:00:50,720
+el cliente se conecta con otros participantes
+de la red.
+
+12
+00:00:51,455 --> 00:00:55,077
+El mensaje En cola confirma que se recibió la
+solicitud.
+
+13
+00:00:55,077 --> 00:00:57,406
+Todavía no ha terminado la descarga.
+
+14
+00:00:58,163 --> 00:01:01,211
+Entra en Actividad. En la pestaña Descargas
+puedes
+
+15
+00:01:01,211 --> 00:01:03,894
+ver cuánto se ha completado de cada archivo.
+
+16
+00:01:04,622 --> 00:01:07,497
+Si necesitas liberar la conexión, pulsa
+Pausar.
+
+17
+00:01:07,497 --> 00:01:11,107
+En el ejemplo nos quedamos en el cuarenta y
+dos por ciento.
+
+18
+00:01:11,830 --> 00:01:14,219
+Cuando quieras seguir, pulsa Reanudar.
+
+19
+00:01:14,219 --> 00:01:17,363
+Si ya no necesitas la descarga, puedes
+cancelarla.
+
+20
+00:01:18,122 --> 00:01:21,048
+La barra vuelve a avanzar. Si cierras la
+vista,
+
+21
+00:01:21,048 --> 00:01:25,593
+el servicio puede seguir descargando mientras
+el servidor esté encendido.
+
+22
+00:01:26,330 --> 00:01:31,297
+Al terminar, revisa el resultado en Historial.
+Para ver el vídeo en Biblioteca,
+
+23
+00:01:31,297 --> 00:01:35,195
+comprueba los permisos de importación y la
+carpeta de destino.
